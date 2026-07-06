@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | American Council for Africa</title>
+<meta name="description" content="Start a partnership with American Council for Africa. Reach our Douala, Cameroon office to discuss matchmaking, advocacy, trade missions, or financing.">
+<link rel="canonical" href="https://www.americancouncilforafrica.com/contact.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="American Council for Africa">
+<meta property="og:title" content="Contact | American Council for Africa">
+<meta property="og:description" content="Start a conversation about doing business in Cameroon.">
+<meta property="og:image" content="assets/aca-logo.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/android-chrome-192x192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/android-chrome-512x512.png">
+<link rel="manifest" href="assets/site.webmanifest">
+<link rel="shortcut icon" href="assets/favicon.ico">
+<meta name="theme-color" content="#14213D">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<noscript><div class="noscript-banner">This site works best with JavaScript enabled. Some navigation and form features are limited without it.</div></noscript>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand" aria-label="American Council for Africa — home">
+      <img src="assets/aca-logo.png" alt="American Council for Africa logo">
+      <span class="brand-word">American Council<br>for Africa<span>Take it to the top!</span></span>
+    </a>
+    <nav class="nav-desktop" aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn-primary">Start a Partnership</a>
+      <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-drawer" aria-label="Mobile">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary">Start a Partnership</a>
+      <div class="drawer-meta">American Council for Africa<br>Douala, Cameroon</div>
+    </div>
+  </nav>
+
+<main id="main-content">
+
+  <section class="page-hero">
+    <div class="container">
+      <p class="breadcrumb"><a href="index.html">Home</a> / Contact</p>
+      <p class="eyebrow">Get In Touch</p>
+      <h1>Let's start the<br><em style="font-style:italic;color:var(--red);">right</em> conversation.</h1>
+      <p class="lede" style="margin-top:1rem;">Tell us what you're building. A real person reviews every message — this isn't a mailing list.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="split" style="align-items:flex-start;">
+
+        <div class="reveal">
+          <form id="contact-form" class="form-grid" novalidate>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+                <p class="field-error">Please enter your name.</p>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                <p class="field-error">Please enter a valid email address.</p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subject">What are you interested in?</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select one</option>
+                <option value="matchmaking">Business Matchmaking</option>
+                <option value="advocacy">Advocacy</option>
+                <option value="missions">Trade Missions</option>
+                <option value="financing">Private Equity Financing</option>
+                <option value="other">Something else</option>
+              </select>
+              <p class="field-error">Please choose an option.</p>
+            </div>
+
+            <div class="field">
+              <label for="message">Tell us about your business</label>
+              <textarea id="message" name="message" required placeholder="What are you trying to build in Cameroon, and where are you today?"></textarea>
+              <p class="field-error">Please share a few details (10 characters minimum).</p>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="justify-content:center;">Send Message</button>
+            <p class="form-note">We typically respond within 2–3 business days.</p>
+          </form>
+
+          <div id="form-success" class="form-success">
+            <strong>Message received.</strong>
+            Thank you — your message has been recorded. Our team will follow up shortly.
+            <p class="form-note" style="margin-top:0.5rem;">(Prototype note: this form validates on the front end only. Submissions will be wired to our Node/Express API in the next build phase.)</p>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="card" style="padding: var(--space-4);">
+            <h3 style="margin-bottom: var(--space-3);">Direct Details</h3>
+
+            <div class="contact-detail">
+              <div class="icon-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <h4>Office</h4>
+                <p>Douala, Cameroon</p>
+                <p class="placeholder">[Street address to be confirmed by client]</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="icon-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.3 1.8.6 2.7a2 2 0 01-.4 2.1L8.1 9.7a16 16 0 006.2 6.2l1.2-1.2a2 2 0 012.1-.4c.9.3 1.8.5 2.7.6a2 2 0 011.7 2z"/></svg>
+              </div>
+              <div>
+                <h4>Phone</h4>
+                <p class="placeholder">[Phone number pending client confirmation]</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="icon-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg>
+              </div>
+              <div>
+                <h4>Email</h4>
+                <p class="placeholder">[Email address pending client confirmation]</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="icon-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+              </div>
+              <div>
+                <h4>Office Hours</h4>
+                <p>Monday – Friday, 9:00 AM – 5:00 PM (WAT)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/aca-logo.png" alt="American Council for Africa logo">
+          <span class="footer-brand-word">American Council for Africa</span>
+        </div>
+        <p class="footer-tagline">"Take it to the top!"</p>
+        <p style="margin-top:1rem; max-width: 34ch; font-size: 0.9rem;">Connecting U.S. business and Cameroon through matchmaking, advocacy, trade missions, and financing.</p>
+      </div>
+      <div>
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="services.html#matchmaking">Matchmaking</a></li>
+          <li><a href="services.html#advocacy">Advocacy</a></li>
+          <li><a href="services.html#missions">Trade Missions</a></li>
+          <li><a href="services.html#financing">Financing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li>Douala, Cameroon</li>
+          <li class="placeholder">[Street address to be confirmed]</li>
+          <li class="placeholder">[Phone number pending]</li>
+          <li class="placeholder">[Email address pending]</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="current-year">2026</span> American Council for Africa. All rights reserved.</span>
+      <div class="social-row" aria-label="Social media"></div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
